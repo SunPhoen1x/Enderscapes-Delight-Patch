@@ -1,0 +1,16 @@
+{
+	"required": true,
+	"package": "com.phoen1x.enderscapesdelightpatch.mixin",
+	"compatibilityLevel": "JAVA_21",
+	"mixins": [
+		"EnderscapesDelightBlocksMixin",
+        "EnderscapesDelightItemsMixin",
+        "EnderscapesDelightItemGroupMixin"
+	],
+	"injectors": {
+		"defaultRequire": 1
+	},
+	"overwrites": {
+		"requireAnnotations": true
+	}
+}

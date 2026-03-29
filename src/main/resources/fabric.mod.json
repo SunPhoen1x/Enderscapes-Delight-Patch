@@ -1,0 +1,33 @@
+{
+	"schemaVersion": 1,
+	"id": "enderscapesdelightpatch",
+	"version": "${version}",
+	"name": "enderscapesdelightpatch",
+	"description": "A Polymer Patch mod for Enderscape's Delight.",
+    "authors": [
+      "Sun_Phoen1x"
+    ],
+    "contact": {
+      "discord": "https://discord.gg/czfFedprM4",
+      "source": "https://github.com/SunPhoen1x/Enderscapes-Delight-Patch",
+      "modrinth": "https://modrinth.com/mod/enderscapes-delight-polymer"
+    },
+	"license": "MIT",
+	"icon": "assets/enderscapesdelightpatch/icon.png",
+	"environment": "*",
+	"entrypoints": {
+		"main": [
+			"com.phoen1x.enderscapesdelightpatch.impl.EnderscapesDelightPatch"
+		]
+	},
+	"mixins": [
+		"enderscapesdelightpatch.mixins.json"
+	],
+	"depends": {
+		"fabricloader": ">=0.18.5",
+        "enderscapes-delight": "*",
+		"minecraft": "~1.21.11",
+		"java": ">=21",
+		"fabric-api": "*"
+	}
+}
